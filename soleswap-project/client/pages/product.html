@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="refresh" content="0; url=../index.html#product">
+  <script>
+    const id = new URLSearchParams(window.location.search).get('id') || '';
+    window.location.href = '../index.html#product' + (id ? '?id=' + id : '');
+  </script>
+</head>
+<body>Redirecting to SoleSwap Product Details...</body>
+</html>
